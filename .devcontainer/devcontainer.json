@@ -25,10 +25,11 @@
 		// Configure properties specific to VS Code.
 		"vscode": {
 			"extensions": [
-				"mathematic.vscode-pdf", // add viewer for pdf-files (this one supports vscode-web)
+				// "mathematic.vscode-pdf", // add viewer for pdf-files (this one supports vscode-web but does display a popup at startup)
 				"ms-vsliveshare.vsliveshare", // add google-docs like typing in same file, click on live-share button in left icon pane
 				"mhutchie.git-graph", // add graphical viewer for branches and commits, click on button in Source-Code tab
-				"GitHub.copilot-chat", "GitHub.copilot" // finish Copilot setup
+				"GitHub.copilot-chat", "GitHub.copilot", // finish Copilot setup
+				"HTMLHint.vscode-htmlhint", "stylelint.vscode-stylelint", "ecmel.vscode-html-css" // html and css syntax checking
 			]
 		}
 	}
